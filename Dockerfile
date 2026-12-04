@@ -14,7 +14,7 @@
 # policy and fails on any violation; mw-check-csp-inline fails the build on an inline script.
 ARG CSP="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 
-FROM node:26-slim@sha256:0d1e33586362bb9e608c4e751e7a9e7edb55c9ac11461ed5666af696cc461dd4 AS build
+FROM node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
@@ -30,7 +30,7 @@ RUN npx mw-check-csp-inline "${CSP}" dist
 # static-server is a minimal Go binary image — no shell, no package manager.
 # See https://github.com/meddleware-org/static-server for configuration details.
 
-FROM quay.io/meddleware-org/static-server:0.1.13@sha256:0952b3c64403ccd340827a13f2a4d96beed756a06edb6d5addac7697864e5b5d
+FROM quay.io/meddleware-org/static-server:0.1.14@sha256:27f3d7a61f19a95b3abfc991d813a178bc1995a15e60f16a35a8a5a6dda4ce8e
 ARG CSP
 ENV CONTENT_SECURITY_POLICY="${CSP}"
 
