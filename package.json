@@ -24,8 +24,8 @@
     "check:network": "mw-network-status --check src/network.json"
   },
   "dependencies": {
-    "@meddleware/design-tokens": "^0.1.15",
-    "@meddleware/ui": "^0.1.48",
+    "@meddleware/design-tokens": "^0.1.16",
+    "@meddleware/ui": "^0.1.49",
     "@meddleware/web-utils": "^0.0.5",
     "vue": "^3.5.46"
   },
