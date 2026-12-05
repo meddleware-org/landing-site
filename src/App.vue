@@ -2,7 +2,7 @@
 // The page shell both pages share: the sticky transparent header (brand, site links, colour mode), the page itself in the main region, and the footer with the copyright line and the legal
 // documents, which are served from this origin. Related: src/mount.ts (mounts it around a view), src/views/ (the two pages).
 // The shared page shell: header, footer, brand mark, colour-mode control and copyright line.
-import { AppFooter, AppHeader, BrandMark, ColorModeControl, CopyrightLine, UiAppShell, useColorMode } from '@meddleware/ui'
+import { AppFooter, AppHeader, BrandMark, ColorModeControl, CopyrightLine, TradingDisclosure, UiAppShell, useColorMode } from '@meddleware/ui'
 
 // Dark is the brand default; a visitor's saved choice always wins.
 // The colour mode, and whether the visitor asked for it to be remembered (nothing is stored until they do).
@@ -40,7 +40,9 @@ const { mode, set, remember, setRemember } = useColorMode('dark')
       <AppFooter variant="dark" docs-url="https://docs.meddleware.co.uk" dev-url="https://meddleware.dev">
         <template #start>
           <!-- The one canonical home of the legal documents: they are served from this origin. -->
-          <CopyrightLine symbol-variant="kopimi" organisation-name="Meddleware" rights-statement="jam" legal-base="/legal/" />
+          <CopyrightLine symbol-variant="kopimi" rights-statement="jam" legal-base="/legal/" />
+          <!-- Who runs the site, as company law asks: Meddleware Ltd's registered particulars and a contact address (design-tokens notice.json). -->
+          <TradingDisclosure />
         </template>
         <!-- The header's links are hidden on a narrow screen (there is no room beside the colour-mode control); they are here too. -->
         <template #end>
