@@ -12,8 +12,7 @@
 # colour mode, no remote image or font), so every fetch directive stays on 'self' (connect-src, img-src and
 # worker-src are no longer opened to any https origin). e2e/csp.spec.ts loads the built pages under exactly this
 # policy and fails on any violation; mw-check-csp-inline fails the build on an inline script.
-# The one inline script is the JSON-LD data block in index.html (never executed); its hash is allowed so the check passes. Re-run `npm run check:csp` and copy the new hash here if that block changes.
-ARG CSP="default-src 'self'; script-src 'self' 'sha256-KxJkMONSh3DXtmaTc4uFi3NjwGdY0wLHVvLwmg8veLw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+ARG CSP="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 
 FROM node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS build
 WORKDIR /app
