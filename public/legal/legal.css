@@ -1,5 +1,7 @@
 /* Shared styles of the static legal pages (landing-site/public/legal). Plain CSS, no script, no font download.
    Colours are chosen for WCAG AAA contrast (7:1) in both colour schemes; the page follows the visitor's system setting. */
+
+/* The light palette is the default; the system font stack needs no download. */
 :root {
   color-scheme: light dark;
   --text: #111111;
@@ -10,6 +12,8 @@
   --panel: #f1f1f1;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
+
+/* The dark palette, used when the visitor's system asks for it; every pair keeps 7:1 contrast. */
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #f2f2f2;
@@ -20,6 +24,8 @@
     --panel: #1d1d1d;
   }
 }
+
+/* A readable measure (about 70 characters), generous line height, and long words wrap instead of widening the page (reflow at 320px). */
 body {
   margin: 0 auto;
   padding: 1rem;
@@ -29,21 +35,35 @@ body {
   background: var(--background);
   overflow-wrap: break-word;
 }
+
+/* Links keep their underline (colour is never the only cue) and show a thick outline when focused with the keyboard. */
 a { color: var(--link); text-underline-offset: 0.15em; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+/* The skip link is off-screen until it receives focus, then it appears in the flow. */
 .skip { position: absolute; left: -999rem; }
 .skip:focus { position: static; display: inline-block; padding: 0.5rem; background: var(--panel); }
+
+/* The header carries the site name as a link home; headings step down in size, one h1 per page. */
 header p { margin: 0 0 1rem; font-weight: 700; }
 h1 { font-size: 1.75rem; line-height: 1.25; margin: 0.5rem 0; }
 h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
 h3, section h2 { font-size: 1.05rem; margin: 0 0 0.25rem; }
+
+/* The "last updated" line is secondary text, still above the 7:1 contrast line. */
 .meta { color: var(--muted); margin-top: 0; }
+
+/* Each item of the privacy and storage pages is a panel with a definition list, which reflows on a narrow screen where a table would not. */
 section { margin: 1rem 0; padding: 0.75rem 1rem; background: var(--panel); border-radius: 0.5rem; }
 dl { margin: 0; }
 dt { font-weight: 700; margin-top: 0.5rem; }
 dd { margin: 0; }
 code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.95em; }
+
+/* The footer repeats the page list and the company line the law requires on a website of a company. */
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.95rem; }
 footer ul { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
 footer a[aria-current="page"] { font-weight: 700; text-decoration: none; color: var(--text); }
+
+/* A visitor who asked for less motion gets none (the page has no animation; this keeps it that way if one is added). */
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
