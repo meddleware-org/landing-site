@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What our sites store in your browser · Meddleware</title>
+    <meta name="description" content="The full list of what Meddleware&#x27;s sites keep in your browser, and when." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="/legal/legal.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the text</a>
+    <header>
+      <p><a href="/">Meddleware</a></p>
+    </header>
+    <main id="main">
+    <h1>What our sites store in your browser</h1>
+    <p class="meta">Last updated <time datetime="2026-12-06">6 December 2026</time></p>
+    <p>
+      <strong>Short answer: almost nothing, and only when you ask for it.</strong> We do not use advertising, analytics or tracking cookies, and there is no cookie banner because
+      there is nothing to agree to: everything below exists only to do something you asked for. If you block all cookies and site storage, our sites still work; you will just have to
+      sign in again and re-choose your settings.
+    </p>
+    <section>
+      <h2>__Host-lib_session</h2>
+      <dl>
+        <dt>What</dt>
+        <dd>A cookie.</dd>
+        <dt>When</dt>
+        <dd>When you sign in to Link in Bio (app.meddleware.link).</dd>
+        <dt>How long</dt>
+        <dd>14 days without use, 60 days at most; removed when you sign out.</dd>
+        <dt>Why</dt>
+        <dd>Keeps you signed in.</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>mw-color-mode and lib-color-mode</h2>
+      <dl>
+        <dt>What</dt>
+        <dd>Browser storage.</dd>
+        <dt>When</dt>
+        <dd>Only when you choose a colour mode and tick &ldquo;Remember on this device&rdquo;.</dd>
+        <dt>How long</dt>
+        <dd>Until you untick the box or clear site data.</dd>
+        <dt>Why</dt>
+        <dd>Remembers light or dark.</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>mw:walrus:consume:… and mw:walrus:pendingCertify:…</h2>
+      <dl>
+        <dt>What</dt>
+        <dd>Browser storage.</dd>
+        <dt>When</dt>
+        <dd>When you start a paid Walrus upload.</dd>
+        <dt>How long</dt>
+        <dd>Until it finishes. The first is removed after 4 days at most; the second stays until the upload is certified, or until you clear site data if you abandon it.</dd>
+        <dt>Why</dt>
+        <dd>So a reload does not lose an upload you paid for.</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>chain-payments:pending:…</h2>
+      <dl>
+        <dt>What</dt>
+        <dd>Browser storage (this tab only).</dd>
+        <dt>When</dt>
+        <dd>When you sign a payment.</dd>
+        <dt>How long</dt>
+        <dd>Until our service confirms it.</dd>
+        <dt>Why</dt>
+        <dd>So a failed submission does not make you pay twice.</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>mw:network and mw:localnet-rpc</h2>
+      <dl>
+        <dt>What</dt>
+        <dd>Browser storage (this tab only).</dd>
+        <dt>When</dt>
+        <dd>When you switch network (for example to the test network).</dd>
+        <dt>How long</dt>
+        <dd>Until you close the tab.</dd>
+        <dt>Why</dt>
+        <dd>Keeps the network you chose while you move around the site.</dd>
+      </dl>
+    </section>
+    <section>
+      <h2>sui-deployer:terms-accepted</h2>
+      <dl>
+        <dt>What</dt>
+        <dd>Browser storage.</dd>
+        <dt>When</dt>
+        <dd>When you accept the Token Issuance tool&rsquo;s terms.</dd>
+        <dt>How long</dt>
+        <dd>Until you clear site data.</dd>
+        <dt>Why</dt>
+        <dd>So we do not ask again.</dd>
+      </dl>
+    </section>
+    <h2>Cloudflare</h2>
+    <p>
+      Our sites are carried by Cloudflare. We have switched off its bot-challenge features, and nothing on <code>meddleware.dev</code> or the Link in Bio domains is set by it. On
+      <code>meddleware.co.uk</code> Cloudflare&rsquo;s own security script may still set a short-lived security entry (<code>cf_clearance</code>, up to 30 minutes, and related items) on the first
+      page load; it is Cloudflare&rsquo;s, used to tell people from automated traffic, and we do not read it. We are working with Cloudflare to remove it.
+    </p>
+    <h2>Your choice</h2>
+    <p>You can remove all of this at any time in your browser&rsquo;s settings for our sites. Nothing here is ever sent to another company.</p>
+    </main>
+    <footer>
+      <nav aria-label="Legal pages">
+      <ul>
+        <li><a href="/legal/index.html">Legal</a></li>
+        <li><a href="/legal/terms.html">Terms of use</a></li>
+        <li><a href="/legal/privacy.html">Privacy notice</a></li>
+        <li><a href="/legal/storage.html" aria-current="page">What we store in your browser</a></li>
+        <li><a href="/legal/requests.html">Complaints and requests about your information</a></li>
+        <li><a href="/legal/acceptable-use.html">Acceptable use</a></li>
+        <li><a href="/legal/copyright-complaints.html">Reporting infringing content</a></li>
+        <li><a href="/legal/security.html">Reporting a security problem</a></li>
+        <li><a href="/legal/accessibility.html">Accessibility</a></li>
+        <li><a href="/legal/copyright.html">Copying our work</a></li>
+        <li><a href="/legal/copyleft.html">Software licence</a></li>
+      </ul>
+      </nav>
+      <p>
+        Meddleware is the trading name of Meddleware Ltd, a private company limited by shares registered in England and Wales,
+        company number 17599393, registered office 66 Paul Street, London, EC2A 4NA.
+      </p>
+    </footer>
+  </body>
+</html>

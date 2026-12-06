@@ -1,0 +1,49 @@
+/* Shared styles of the static legal pages (landing-site/public/legal). Plain CSS, no script, no font download.
+   Colours are chosen for WCAG AAA contrast (7:1) in both colour schemes; the page follows the visitor's system setting. */
+:root {
+  color-scheme: light dark;
+  --text: #111111;
+  --muted: #3a3a3a;
+  --background: #ffffff;
+  --link: #0a3a82;
+  --rule: #767676;
+  --panel: #f1f1f1;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f2f2f2;
+    --muted: #cfcfcf;
+    --background: #121212;
+    --link: #a9d0ff;
+    --rule: #8a8a8a;
+    --panel: #1d1d1d;
+  }
+}
+body {
+  margin: 0 auto;
+  padding: 1rem;
+  max-width: 46rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+  overflow-wrap: break-word;
+}
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { position: static; display: inline-block; padding: 0.5rem; background: var(--panel); }
+header p { margin: 0 0 1rem; font-weight: 700; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0.5rem 0; }
+h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
+h3, section h2 { font-size: 1.05rem; margin: 0 0 0.25rem; }
+.meta { color: var(--muted); margin-top: 0; }
+section { margin: 1rem 0; padding: 0.75rem 1rem; background: var(--panel); border-radius: 0.5rem; }
+dl { margin: 0; }
+dt { font-weight: 700; margin-top: 0.5rem; }
+dd { margin: 0; }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.95em; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.95rem; }
+footer ul { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+footer a[aria-current="page"] { font-weight: 700; text-decoration: none; color: var(--text); }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

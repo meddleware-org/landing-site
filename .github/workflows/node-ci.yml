@@ -45,7 +45,7 @@ jobs:
         run: npx mw-audit-gate
 
       - name: Shared files and deployment records are current
-        run: npm run check:network && npx mw-sync --check
+        run: npm run check:network && npm run check:llms && npx mw-sync --check
       # vue-tsc over the sources.
       - name: Type check
         run: npm run type-check

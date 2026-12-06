@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terms of use and risk warnings · Meddleware</title>
+    <meta name="description" content="What Meddleware&#x27;s tools are, what they cost, what we do and do not promise, and the risks of using a blockchain." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="/legal/legal.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the text</a>
+    <header>
+      <p><a href="/">Meddleware</a></p>
+    </header>
+    <main id="main">
+    <h1>Terms of use and risk warnings</h1>
+    <p class="meta">Last updated <time datetime="2026-12-06">6 December 2026</time></p>
+    <p>
+      These terms apply when you use Meddleware's tools and sites (Access Gate, Walrus Storage, Sealed Storage, Token Issuance, the
+      Treasury view, the dashboard and the documentation). By using them you agree to these terms. If you do not agree, please do
+      not use them. They are an agreement with Meddleware Ltd, trading as Meddleware (company number 17599393).
+    </p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>The tools are software that helps you use public networks (Sui and Walrus). <strong>You hold your own keys and your own funds.</strong> We never do.</li>
+      <li>Transactions you sign are final. We cannot reverse them, and neither can anyone else.</li>
+      <li>The tools are new. They have not yet been audited by an independent firm. Use only what you can afford to lose.</li>
+      <li>We are not a bank, a broker or an adviser. Nothing here is financial, legal or tax advice, and we do not promote any token as an investment.</li>
+    </ul>
+
+    <h2>1. What we provide</h2>
+    <p>
+      We provide software interfaces and, for Walrus uploads, a relay service. Each transaction is built in your browser and signed by
+      your own wallet, then carried out on the Sui network. We do not hold, control or have access to your keys, your seed phrase or your
+      funds, and we cannot move them.
+    </p>
+    <ul>
+      <li><strong>Access Gate</strong> lets someone who creates a gate sell or give out passes. The gate creator, not Meddleware, is the seller of any pass and is responsible for what it grants. Meddleware receives a commission set on the blockchain.</li>
+      <li><strong>Walrus Storage</strong> uploads files to the Walrus network. Storage itself is provided by that network. What you store there is public unless you seal it.</li>
+      <li><strong>Sealed Storage</strong> encrypts files in your browser before upload, so that only holders of a pass can open them. Opening depends on independent third-party key servers that we do not control.</li>
+      <li><strong>Token Issuance</strong> lets you create a token from your own wallet. You are the issuer of any token you create and solely responsible for it, including how it is described and marketed. We do not list, recommend or endorse anyone's token.</li>
+    </ul>
+
+    <h2>2. Prices and fees</h2>
+    <p>
+      You see every price before you sign. Fees are set on the blockchain or in the published relay configuration and are paid in SUI. Network
+      fees (gas) and Walrus storage fees are separate and go to the network, not to us. The values at the time of writing are:
+    </p>
+    <ul>
+      <li>Upload relay tip: 0.0001 SUI plus a very small amount per kilobyte (under 0.0007 SUI for the largest upload).</li>
+      <li>Access Gate commission: 0.2% of a pass price, at least 0.0005 SUI per paid pass, and never more than 10%.</li>
+      <li>Making a gate free: a one-off fee of 1 SUI. Creating a token: 2 SUI.</li>
+    </ul>
+    <p>
+      The <a href="https://treasury.meddleware.co.uk/">Treasury</a> page shows what the platform has received. Fees may change; changes are made by the platform
+      administrators through the blockchain (and cannot exceed the limits written into the contract), and the price you see before signing is the price you pay.
+      Meddleware Ltd is not registered for VAT, so no VAT is added. If that changes, we will say so on this page before the change applies.
+    </p>
+
+    <h2>3. Your right to cancel</h2>
+    <p>
+      If you are a consumer, you may cancel a purchase of Meddleware's own fees within 14 days and we will return our fee to the address that
+      paid it. We cannot return network fees or Walrus storage fees, which are not ours. Write to
+      <a href="mailto:support@meddleware.co.uk">support@meddleware.co.uk</a> with the transaction digest.
+    </p>
+
+    <h2>4. Refunds</h2>
+    <p>On-chain payments cannot be reversed by us. We will refund, by sending SUI to the paying address, where:</p>
+    <ol>
+      <li>an upload you paid for with a relay tip or pass use failed because of our service (the upload was not certified on Walrus and the failure was on our side): we refund the tip or restore the use;</li>
+      <li>you were charged a platform fee for a transaction that did not deliver what was described because of a defect in our software; or</li>
+      <li>the law requires it (for example the Consumer Rights Act 2015 remedies for faulty digital content).</li>
+    </ol>
+    <p>
+      We do not refund network gas or Walrus storage fees, a token, gate or pass you created and later regret, changes in the price of SUI, or losses from
+      a compromised wallet. Ask at <a href="mailto:support@meddleware.co.uk">support@meddleware.co.uk</a> within 30 days, with the transaction digest.
+    </p>
+
+    <h2>5. Risks you accept</h2>
+    <p>These are the known risks. Please read them before you use a tool with anything of value.</p>
+    <ul>
+      <li><strong>Software risk.</strong> The smart contracts and apps are new. They have been tested by us, and have not yet been audited by an independent firm. A flaw could lose funds or data permanently.</li>
+      <li><strong>The contracts can still be upgraded.</strong> For now the packages on Sui can be changed by the platform's administrators, who hold the upgrade rights through a multisignature address. We plan to make the packages permanently unchangeable after an independent review; until then you are trusting the administrators as well as the code. When that changes, we will say so on the Treasury page and in the documentation.</li>
+      <li><strong>Irreversible transactions.</strong> A transaction you sign cannot be undone. Check the address, the amount and the network (test network or main network) before you sign.</li>
+      <li><strong>Public data.</strong> Files stored on Walrus are public unless you seal them, and anything written to a blockchain is public and permanent. We cannot delete it.</li>
+      <li><strong>Sealed Storage depends on others.</strong> Opening sealed files needs a majority of independent key servers to be working and honest. If too many fail or leave, sealed files may become unreadable, and if enough collude they could be read. Keep your own copy of anything important.</li>
+      <li><strong>Wallets and keys.</strong> If you lose your keys, nobody can recover your funds or passes. If someone else gets them, they can take everything. Use a wallet you trust and keep your recovery phrase offline.</li>
+      <li><strong>Networks change.</strong> Sui, Walrus and the services we rely on can be down, change their rules or fees, or stop. We are not responsible for them.</li>
+      <li><strong>Tokens and passes made by others.</strong> Anyone can create a token or a gate. Many are worthless or fraudulent. We do not check them and do not recommend any. Nothing on our sites is an offer or a recommendation to buy a token or a pass as an investment.</li>
+      <li><strong>Prices move.</strong> The value of SUI and other tokens can fall to nothing.</li>
+    </ul>
+
+    <h2>6. Who may use the tools</h2>
+    <p>
+      You must be 18 or over. You confirm that you are not a person subject to sanctions and will not use the tools to deal with one, and that
+      you will obey the law that applies to you. Do not use the tools to promote a token, pass or other asset as an investment to consumers in the UK
+      unless you are entitled to. Our <a href="/legal/acceptable-use.html">acceptable use</a> page applies. We may refuse service, or stop showing content that breaks it.
+    </p>
+
+    <h2>7. Our work and yours</h2>
+    <p>
+      Our software is published under the 0BSD licence and our own writing and images are shared freely: see
+      <a href="/legal/copyright.html">Copying our work</a>. What you publish or create with our tools is yours, and you must have the right to publish it.
+    </p>
+
+    <h2>8. What we promise, and what we do not</h2>
+    <p>
+      The tools are provided as they are. We work hard to make them reliable, but we do not promise that they will always be available, error free or
+      suitable for your purpose. Nothing in these terms limits liability for death or personal injury caused by negligence, for fraud, or for anything else the law
+      does not allow us to limit, and nothing takes away rights you have as a consumer. Otherwise, our total liability to you for a service is limited to the fees you paid us for it in the 12
+      months before the claim, and we are not liable for indirect losses, lost profit, or losses caused by the blockchain, a wallet, a third-party key server
+      or something outside our control.
+    </p>
+
+    <h2>9. Problems and disputes</h2>
+    <p>
+      Write to <a href="mailto:support@meddleware.co.uk">support@meddleware.co.uk</a>. We reply within five working days and aim to settle within 30 days. A dispute between
+      a gate creator and a pass buyer is between them, though we can supply the on-chain record. If we cannot settle it, either of us may go to the courts of
+      England and Wales; if you are a consumer living in the UK you may also bring a claim where you live. Complaints about how we handle personal information are
+      explained <a href="/legal/requests.html">here</a>.
+    </p>
+
+    <h2>10. Changes and law</h2>
+    <p>
+      We will update these terms from time to time, with the date at the top. Earlier versions are kept in the history of
+      <a href="https://github.com/meddleware-org/landing-site/commits/main/public/legal">our public repository</a>. We will give at least 14 days' notice of a
+      change that makes the terms worse for you where we are able to. These terms are governed by the law of England and Wales.
+    </p>
+    <p>
+      <strong>Review status.</strong> These terms were written by Meddleware and have not yet been reviewed by a lawyer. We will say here when they have been.
+    </p>
+    </main>
+    <footer>
+      <nav aria-label="Legal pages">
+      <ul>
+        <li><a href="/legal/index.html">Legal</a></li>
+        <li><a href="/legal/terms.html" aria-current="page">Terms of use</a></li>
+        <li><a href="/legal/privacy.html">Privacy notice</a></li>
+        <li><a href="/legal/storage.html">What we store in your browser</a></li>
+        <li><a href="/legal/requests.html">Complaints and requests about your information</a></li>
+        <li><a href="/legal/acceptable-use.html">Acceptable use</a></li>
+        <li><a href="/legal/copyright-complaints.html">Reporting infringing content</a></li>
+        <li><a href="/legal/security.html">Reporting a security problem</a></li>
+        <li><a href="/legal/accessibility.html">Accessibility</a></li>
+        <li><a href="/legal/copyright.html">Copying our work</a></li>
+        <li><a href="/legal/copyleft.html">Software licence</a></li>
+      </ul>
+      </nav>
+      <p>
+        Meddleware is the trading name of Meddleware Ltd, a private company limited by shares registered in England and Wales,
+        company number 17599393, registered office 66 Paul Street, London, EC2A 4NA.
+      </p>
+    </footer>
+  </body>
+</html>

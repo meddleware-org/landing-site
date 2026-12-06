@@ -1,8 +1,10 @@
 # Meddleware
 
-> Permissionless, wallet-based tools for Sui and Walrus: storage, sealed (encrypted) storage, NFT-gated access passes, token issuance and an organisation treasury view. No accounts; you connect a Sui wallet.
+> Permissionless, wallet-based tools for Sui and Walrus: storage, sealed (encrypted) storage, NFT-gated access passes, token issuance and an organisation treasury view. No accounts; you connect a Sui wallet. Open source (0BSD). Live on Sui testnet; mainnet is coming.
 
 Address: https://meddleware.co.uk
+
+Meddleware is the trading name of Meddleware Ltd, a company registered in England and Wales (no. 17599393). The tools never hold your keys or funds; transactions are signed by your own wallet.
 
 ## Tools
 
@@ -13,8 +15,18 @@ Address: https://meddleware.co.uk
 - [Token Issuance](https://sui-token-issuance.meddleware.co.uk)
 - [Treasury](https://treasury.meddleware.co.uk)
 - [Status](https://status.meddleware.co.uk)
+- [Roadmap](https://roadmap.meddleware.co.uk)
 
 ## Documentation
 
 - [User documentation (llms.txt)](https://docs.meddleware.co.uk/llms.txt)
 - [Developer documentation (llms.txt)](https://meddleware.dev/llms.txt)
+- [Source code](https://github.com/meddleware-org)
+
+## Legal
+
+- [Terms of use and risk warnings](https://meddleware.co.uk/legal/terms.html)
+- [Privacy notice](https://meddleware.co.uk/legal/privacy.html)
+- [What our sites store in your browser](https://meddleware.co.uk/legal/storage.html)
+- [Acceptable use](https://meddleware.co.uk/legal/acceptable-use.html)
+- [Security contact](https://meddleware.co.uk/.well-known/security.txt)

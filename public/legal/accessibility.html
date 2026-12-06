@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accessibility · Meddleware</title>
+    <meta name="description" content="How Meddleware aims to be usable by everyone, how we test it and how to tell us about a problem." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="/legal/legal.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the text</a>
+    <header>
+      <p><a href="/">Meddleware</a></p>
+    </header>
+    <main id="main">
+    <h1>Accessibility</h1>
+    <p class="meta">Last updated <time datetime="2026-12-06">6 December 2026</time></p>
+    <p>We want everyone to be able to use Meddleware, whatever device or assistive technology they use.</p>
+    <h2>What we aim for</h2>
+    <ul>
+      <li>Every page meets the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. Our automated tests check this on every change, in five browsers, and a change that fails them is not released.</li>
+      <li>Text and controls aim for the stricter AAA contrast ratio of 7:1.</li>
+      <li>Pages work at 320 pixels wide and at 200% text size, with the keyboard alone, with a screen reader, in your system&rsquo;s high-contrast or forced-colours mode, and with reduced motion if you have asked for it.</li>
+      <li>Nothing depends on colour alone, sound alone or a time limit you cannot extend.</li>
+    </ul>
+    <h2>What we know is not yet right</h2>
+    <p>
+      Our automated checks pass on every page we publish. We have not yet had the tools tested by people who use screen readers every day, so there may be problems the automated checks
+      cannot find. Signing transactions happens in your wallet, which we do not make; how accessible it is depends on the wallet you choose.
+    </p>
+    <h2>Tell us</h2>
+    <p>
+      If something does not work for you, or you need information in another format, write to <a href="mailto:accessibility@meddleware.co.uk">accessibility@meddleware.co.uk</a> with the page address and what happened.
+      We acknowledge within five working days and will try to help even before the page is fixed.
+    </p>
+    <h2>How we test</h2>
+    <p>Automated checks (axe-core) and keyboard and layout tests run on every change in Chromium, Firefox and WebKit, on desktop and phone sizes.</p>
+    </main>
+    <footer>
+      <nav aria-label="Legal pages">
+      <ul>
+        <li><a href="/legal/index.html">Legal</a></li>
+        <li><a href="/legal/terms.html">Terms of use</a></li>
+        <li><a href="/legal/privacy.html">Privacy notice</a></li>
+        <li><a href="/legal/storage.html">What we store in your browser</a></li>
+        <li><a href="/legal/requests.html">Complaints and requests about your information</a></li>
+        <li><a href="/legal/acceptable-use.html">Acceptable use</a></li>
+        <li><a href="/legal/copyright-complaints.html">Reporting infringing content</a></li>
+        <li><a href="/legal/security.html">Reporting a security problem</a></li>
+        <li><a href="/legal/accessibility.html" aria-current="page">Accessibility</a></li>
+        <li><a href="/legal/copyright.html">Copying our work</a></li>
+        <li><a href="/legal/copyleft.html">Software licence</a></li>
+      </ul>
+      </nav>
+      <p>
+        Meddleware is the trading name of Meddleware Ltd, a private company limited by shares registered in England and Wales,
+        company number 17599393, registered office 66 Paul Street, London, EC2A 4NA.
+      </p>
+    </footer>
+  </body>
+</html>

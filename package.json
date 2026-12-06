@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/landing-site",
-  "version": "0.0.31",
+  "version": "0.0.32",
   "private": true,
   "type": "module",
   "scripts": {
@@ -11,7 +11,7 @@
     "lint:css": "stylelint \"src/**/*.{css,vue}\"",
     "lint:js": "eslint .",
     "lint": "npm run lint:css && npm run lint:js && npm run lint:html",
-    "lint:html": "html-validate \"src/**/*.vue\"",
+    "lint:html": "html-validate \"src/**/*.vue\" \"public/legal/*.html\"",
     "licenses": "mw-third-party-licenses",
     "check:licenses": "mw-third-party-licenses --check",
     "test": "vitest run",
@@ -21,7 +21,9 @@
     "shots": "SHOTS=1 playwright test",
     "lhci": "npm run build && lhci autorun",
     "gen:network": "mw-network-status --out src/network.json",
-    "check:network": "mw-network-status --check src/network.json"
+    "check:network": "mw-network-status --check src/network.json",
+    "gen:llms": "node scripts/gen-llms.mjs",
+    "check:llms": "node scripts/gen-llms.mjs --check"
   },
   "dependencies": {
     "@meddleware/design-tokens": "^0.1.16",
