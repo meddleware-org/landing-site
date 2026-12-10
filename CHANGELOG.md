@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.33] - 2026-12-10
+
+### Added
+
+- The 'Run my own' path of the role guide links to the developer site's self-hosting guide as well as the source code (FU-0170); the link goes live when dev-site with the guide is deployed.
+
 ## [0.0.32] - 2026-12-06
 
 ### Added

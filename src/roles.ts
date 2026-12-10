@@ -3,8 +3,8 @@ import type { RoleGuideRole } from '@meddleware/ui'
 
 /**
  * The role guide's paths ("I'm here to…"), approved 2026-11-20 (docs/copy-review/2026-11-landing-and-role-guide.md §4). About the
- * platform, never one tool or technology. Links go only to pages that exist. "Run my own" links to the source code until the lean
- * self-hosting guide exists (workspace FU-0170).
+ * platform, never one tool or technology. Links go only to pages that exist. "Run my own" links to the lean self-hosting guide on the
+ * developer site (workspace FU-0170) and to the source code.
  */
 export const ROLES: RoleGuideRole[] = [
   {
@@ -47,7 +47,10 @@ export const ROLES: RoleGuideRole[] = [
     steps: ['Choose the tools you want to offer.', 'Host them on your own server.', 'Run them under your own name.'],
     need: 'A server and a domain.',
     get: 'The same tools, yours to run.',
-        // Until the lean self-hosting guide exists, this path links to the source.
-    links: [{ text: 'Source code ↗', href: 'https://github.com/meddleware-org' }],
+        // The lean self-hosting guide on the developer site, and the source.
+    links: [
+      { text: 'Self-hosting guide ↗', href: 'https://meddleware.dev/platform/self-hosting' },
+      { text: 'Source code ↗', href: 'https://github.com/meddleware-org' },
+    ],
   },
 ]
